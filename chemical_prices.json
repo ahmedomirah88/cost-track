@@ -1,0 +1,90 @@
+{
+  "X-ray Analysis": [
+    {
+      "name": "GA powder",
+      "price": 1400.0
+    }
+  ],
+  "Insoluble Residue (IR)": [
+    {
+      "name": "HCl 37%",
+      "price": 600.0
+    },
+    {
+      "name": "NaOH",
+      "price": 1200.0
+    },
+    {
+      "name": "Filter paper",
+      "price": 1450.0
+    }
+  ],
+  "Free SiO2": [
+    {
+      "name": "HCl 37%",
+      "price": 600.00
+    },
+    {
+      "name": "NaOH",
+      "price": 1000.0
+    },
+    {
+      "name": "KHSO\u2084",
+      "price": 1500.0
+    },
+    {
+      "name": "Filter paper",
+      "price": 1450.0
+    }
+  ],
+  "Cl by Methrom": [
+    {
+      "name": "HNO3",
+      "price": 1000.0
+    },
+    {
+      "name": "AgNO3 0.05N",
+      "price": 755.56
+    },
+    {
+      "name": "Filter paper",
+      "price": 1450.0
+    },
+    {
+      "name": "Electrode share",
+      "price": 200.0
+    }
+  ],
+  "Free Lime": [
+    {
+      "name": "Ethylene glycol",
+      "price": 1250.0
+    },
+    {
+      "name": "Filter paper",
+      "price": 1450.0
+    }
+  ],
+  "CK Content": [
+    {
+      "name": "EDTA 0.05N",
+      "price": 372.0
+    },
+    {
+      "name": "NaOH",
+      "price": 1500.0
+    },
+    {
+      "name": "Triethylamine",
+      "price": 24000.0
+    },
+    {
+      "name": "GF filter paper",
+      "price": 1450.0
+    },
+    {
+      "name": "Ethanol",
+      "price": 2500.0
+    }
+  ]
+}
