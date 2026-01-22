@@ -1,0 +1,29 @@
+2026-01-21 09:50:12,179 - __main__ - INFO - Records filtered: 17 records, Total cost: EGP145595.01
+2026-01-21 09:50:32,433 - __main__ - INFO - Records filtered: 17 records, Total cost: EGP145595.01
+2026-01-21 09:50:34,591 - __main__ - INFO - Records filtered: 10 records, Total cost: EGP1604.30
+2026-01-21 09:50:41,443 - __main__ - INFO - Records filtered: 2 records, Total cost: EGP32368.07
+2026-01-21 09:50:46,780 - __main__ - INFO - Records filtered: 3 records, Total cost: EGP66630.90
+2026-01-21 09:51:22,038 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 09:51:22,040 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 09:51:22,424 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 09:51:22,425 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 09:51:22,602 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 09:51:22,603 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 14:38:49,856 - __main__ - INFO - Records filtered: 17 records, Total cost: EGP145595.01
+2026-01-22 14:40:09,258 - __main__ - INFO - Records filtered: 17 records, Total cost: EGP145595.01
+2026-01-22 15:26:19,690 - __main__ - INFO - Records filtered: 17 records, Total cost: EGP145595.01
+2026-01-22 21:54:07,453 - __main__ - INFO - Records filtered: 17 records, Total cost: EGP145595.01
+2026-01-22 21:55:44,739 - __main__ - INFO - Test record added: X-ray Analysis, 100 tests, Total: EGP900.00
+2026-01-22 21:55:46,383 - __main__ - INFO - Records filtered: 18 records, Total cost: EGP146495.01
+2026-01-22 22:12:58,316 - __main__ - INFO - Test record added: amr shampo, 1000 tests, Total: EGP20770.00
+2026-01-22 22:12:59,872 - __main__ - INFO - Records filtered: 19 records, Total cost: EGP167265.01
+2026-01-22 22:13:50,926 - __main__ - INFO - Records filtered: 1 records, Total cost: EGP20770.00
+2026-01-22 22:21:36,023 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-22 22:21:36,025 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-22 22:21:36,438 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-22 22:21:36,439 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-22 22:21:36,633 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-22 22:21:36,643 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-22 22:22:49,297 - __main__ - INFO - Records filtered: 19 records, Total cost: EGP167265.01
+2026-01-22 22:22:58,948 - __main__ - INFO - Records filtered: 19 records, Total cost: EGP167265.01
+2026-01-22 22:23:13,882 - __main__ - INFO - Records filtered: 1 records, Total cost: EGP20770.00

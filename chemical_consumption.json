@@ -1,0 +1,148 @@
+{
+  "X-ray Analysis": [
+    {
+      "name": "GA powder",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 1000,
+      "unit": "kg"
+    }
+  ],
+  "Insoluble Residue (IR)": [
+    {
+      "name": "HCl 37%",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 66,
+      "unit": "L"
+    },
+    {
+      "name": "NaOH",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 100,
+      "unit": "kg"
+    },
+    {
+      "name": "Filter paper",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 66.67,
+      "unit": "100 papers"
+    }
+  ],
+  "Free SiO2": [
+    {
+      "name": "HCl 37%",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 20,
+      "unit": "L"
+    },
+    {
+      "name": "NaOH",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 83,
+      "unit": "kg"
+    },
+    {
+      "name": "KHSO\u2084",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 100,
+      "unit": "kg"
+    },
+    {
+      "name": "Filter paper",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 50,
+      "unit": "100 papers"
+    }
+  ],
+  "Cl by Methrom": [
+    {
+      "name": "HNO3",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 100,
+      "unit": "L"
+    },
+    {
+      "name": "AgNO3 0.05N",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 22.22,
+      "unit": "L"
+    },
+    {
+      "name": "Filter paper",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 100,
+      "unit": "100 papers"
+    },
+    {
+      "name": "Electrode share",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 35.0,
+      "unit": "each"
+    }
+  ],
+  "Free Lime": [
+    {
+      "name": "Ethylene glycol",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 12.5,
+      "unit": "L"
+    },
+    {
+      "name": "Filter paper",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 100,
+      "unit": "100 papers"
+    }
+  ],
+  "CK Content": [
+    {
+      "name": "EDTA 0.05N",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 4,
+      "unit": "L"
+    },
+    {
+      "name": "NaOH",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 1000,
+      "unit": "kg"
+    },
+    {
+      "name": "Triethylamine",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 80,
+      "unit": "L"
+    },
+    {
+      "name": "GF filter paper",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 100,
+      "unit": "100 papers"
+    },
+    {
+      "name": "Ethanol",
+      "quantity_per_unit": 1,
+      "tests_per_unit": 50,
+      "unit": "L"
+    }
+  ],
+  "amr shampo": [
+    {
+      "name": "phosphoric acid",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 4.0,
+      "unit": "kg"
+    },
+    {
+      "name": "nitric",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 2.0,
+      "unit": "kg"
+    },
+    {
+      "name": "dis wa",
+      "quantity_per_unit": 1.0,
+      "tests_per_unit": 50.0,
+      "unit": "L"
+    }
+  ]
+}
